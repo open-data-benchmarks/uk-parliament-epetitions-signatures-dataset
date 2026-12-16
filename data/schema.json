@@ -1,0 +1,434 @@
+{
+  "repo": "uk-parliament-epetitions-signatures-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "petitions_combined.parquet",
+      "rows": 357469,
+      "bytes": 33746968,
+      "columns": [
+        {
+          "column": "created_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "links.self",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "action",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "background",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "additional_details",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "signature_count",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "updated_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "rejected_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "opened_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "closed_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "moderation_threshold_reached_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "response_threshold_reached_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "government_response_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate_threshold_reached_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "scheduled_debate_date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate_outcome_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "rejection.code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "rejection.details",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "departments",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "topics",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "government_response.responded_on",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "government_response.summary",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "government_response.details",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "government_response.created_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "government_response.updated_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate.debated_on",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate.transcript_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate.video_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate.debate_pack_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate.public_engagement_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate.debate_summary_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate.overview",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column34",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column35",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column36",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column37",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column38",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column39",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column40",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column41",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column42",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column43",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column44",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column45",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column46",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column47",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column48",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column49",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column50",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column51",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "petitions_all.parquet",
+      "rows": 222075,
+      "bytes": 19935638,
+      "columns": [
+        {
+          "column": "created_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "links.self",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "action",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "background",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "additional_details",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "signature_count",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "updated_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "rejected_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "opened_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "closed_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "moderation_threshold_reached_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "response_threshold_reached_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "government_response_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate_threshold_reached_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "scheduled_debate_date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate_outcome_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "creator_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "rejection.code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "rejection.details",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "departments",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "topics",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "government_response.responded_on",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "government_response.summary",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "government_response.details",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "government_response.created_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "government_response.updated_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate.debated_on",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate.transcript_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate.video_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate.debate_pack_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "debate.overview",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column33",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column34",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column35",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column36",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column37",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column38",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column39",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column40",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column41",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column42",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column43",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column44",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column45",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column46",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column47",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column48",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column49",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column50",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
