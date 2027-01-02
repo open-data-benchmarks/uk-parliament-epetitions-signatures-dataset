@@ -1,3 +1,5 @@
+> **Upstream Provenance & License Notice**: Original author: **Wehliem Bekar**; original source: https://www.kaggle.com/datasets/wilomentena/uk-government-petitions; original license: **CC BY-NC-SA 4.0**. Processing by Open Data Benchmarks: converted source files into columnar ZSTD Parquet / UTF-8 CSV and added schema documentation. No ownership is claimed; the original upstream license governs all use and redistribution.
+
 # UK Parliament E-Petitions & Public Signatures Dataset
 
 > Official UK Government and Parliament e-petitions with signature counts, topics, and government responses — ZSTD Parquet.
